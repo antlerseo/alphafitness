@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alpha Fitness | Become the Strongest Version of You</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+  <!-- NAVBAR -->
+  <header id="site-nav" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-slate-800/40 bg-slate-950/60 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-red-500 to-lime-300 flex items-center justify-center shadow-lg shadow-red-500/40">
+          <span class="heading-font text-lg tracking-[0.18em]">AF</span>
+        </div>
+        <span class="heading-font text-lg tracking-[0.3em]">ALPHA FITNESS</span>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="#cta-main" class="px-4 py-2 rounded-full text-xs font-semibold bg-red-600 hover:bg-red-500 shadow-lg shadow-red-500/40 transition">
+          Start Free Trial
+        </a>
+      </nav>
+
+      <button id="nav-toggle" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-700 text-slate-200">
+        <span class="sr-only">Toggle navigation</span>
+        <div class="space-y-1.5">
+          <span class="block w-5 h-[2px] bg-slate-200"></span>
+          <span class="block w-5 h-[2px] bg-slate-200"></span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden max-h-0 overflow-hidden transition-all duration-300 bg-slate-950/95 border-t border-slate-800/60">
+      <nav class="px-6 py-4 flex flex-col gap-3 text-sm">
+        <a href="#hero" class="nav-link-mobile">Home</a>
+        <a href="about.html" class="nav-link-mobile">About</a>
+        <a href="services.html" class="nav-link-mobile">Services</a>
+        <a href="gallery.html" class="nav-link-mobile">Gallery</a>
+        <a href="contact.html" class="nav-link-mobile">Contact</a>
+        <a href="#cta-main" class="mt-2 px-4 py-2 rounded-full text-xs font-semibold bg-red-600 text-center">
+          Start Free Trial
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+    <!-- Background -->
+    <div class="absolute inset-0">
+      <img src="assets/hero-alpha-fitness.jpg" alt="Athlete training in a gym" class="w-full h-full object-cover scale-105 hero-img" />
+      <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-950/70 to-slate-900/10"></div>
+      <div class="absolute -bottom-40 -right-32 w-[380px] h-[380px] bg-red-600/40 blur-[120px] rounded-full"></div>
+      <div class="absolute -top-32 -left-24 w-[280px] h-[280px] bg-lime-300/30 blur-[100px] rounded-full"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative max-w-7xl mx-auto w-full px-6 lg:px-8 pt-28 pb-16 flex flex-col lg:flex-row items-center gap-12">
+      <!-- Left -->
+      <div class="w-full lg:w-1/2 space-y-8 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-700/70 bg-slate-900/60 text-[11px] uppercase tracking-[0.16em]">
+          <span class="w-1.5 h-1.5 rounded-full bg-lime-300 animate-pulse"></span>
+          <span>Strength • Discipline • Progress</span>
+        </div>
+
+        <h1 class="heading-font text-4xl sm:text-5xl lg:text-6xl leading-tight">
+          Become the<br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-orange-400 to-lime-300 animate-gradient">
+            Strongest Version
+          </span><br />
+          of You.
+        </h1>
+
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl">
+          Alpha Fitness is built for everyday athletes who want real progress — not just selfies.
+          Train with elite equipment, structured coaching, and a community that actually shows up.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#cta-main" class="primary-btn">
+            Start Your Free Trial
+          </a>
+          <a href="contact.html" class="ghost-btn">
+            Book a Gym Tour
+          </a>
+          <p class="text-[11px] text-slate-400">
+            No long-term lock-in • Real coaching • Real results
+          </p>
+        </div>
+
+        <div class="flex gap-6 pt-4 text-xs text-slate-300">
+          <div>
+            <p class="heading-font text-2xl">24/7</p>
+            <p class="text-slate-400">Access</p>
+          </div>
+          <div>
+            <p class="heading-font text-2xl">1:1</p>
+            <p class="text-slate-400">Coaching</p>
+          </div>
+          <div>
+            <p class="heading-font text-2xl">100+</p>
+            <p class="text-slate-400">Active Members</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Feature Card -->
+      <div class="w-full lg:w-1/2 flex justify-center lg:justify-end reveal delay-100">
+        <div class="relative w-full max-w-md">
+          <div class="glass-panel p-6 space-y-5">
+            <div class="flex items-center justify-between">
+              <p class="text-xs uppercase tracking-[0.18em] text-slate-400">Today’s Focus</p>
+              <span class="inline-flex items-center gap-1 text-[11px] text-lime-300">
+                <span class="w-1.5 h-1.5 rounded-full bg-lime-300 animate-pulse"></span> Live Coaching
+              </span>
+            </div>
+
+            <div>
+              <p class="heading-font text-2xl mb-1">Strength & Conditioning</p>
+              <p class="text-xs text-slate-300">
+                Compound lifts • Form-first coaching • Progression tracking.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 text-[11px] text-slate-300">
+              <div class="mini-stat">
+                <p class="heading-font text-lg">6</p>
+                <p class="text-slate-400">Racks</p>
+              </div>
+              <div class="mini-stat">
+                <p class="heading-font text-lg">4</p>
+                <p class="text-slate-400">Platforms</p>
+              </div>
+              <div class="mini-stat">
+                <p class="heading-font text-lg">∞</p>
+                <p class="text-slate-400">Progress</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-2">
+              <div class="flex -space-x-2">
+                <span class="avatar-dot bg-red-500"></span>
+                <span class="avatar-dot bg-orange-400"></span>
+                <span class="avatar-dot bg-lime-300"></span>
+              </div>
+              <p class="text-[11px] text-slate-400">
+                “Best coaching I’ve had in years.”
+              </p>
+            </div>
+
+            <a href="services.html" class="inline-flex items-center gap-2 text-[11px] text-lime-300 hover:text-lime-200">
+              Explore Training Programs
+              <span>➜</span>
+            </a>
+          </div>
+
+          <div class="floating-pill">
+            <p class="text-[11px] uppercase tracking-[0.16em] text-slate-300">
+              Real Progress • Real People
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY TRAIN HERE -->
+  <section class="py-20 bg-slate-950" id="why">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
+        <div>
+          <p class="eyebrow">Why Alpha Fitness</p>
+          <h2 class="section-title">A Gym Built for Real Progress</h2>
+        </div>
+        <p class="text-sm text-slate-300 max-w-lg">
+          No ego-lifting circus. No confusion. Just smart training, structure, and an environment
+          where showing up becomes the easiest part of your day.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 reveal delay-100">
+        <article class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3 class="feature-title">Elite Equipment</h3>
+          <p class="feature-text">
+            Premium machines, calibrated plates, platforms, and a strength zone that lets you train like an athlete.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🧠</div>
+          <h3 class="feature-title">Expert Coaching</h3>
+          <p class="feature-text">
+            Certified coaches who fix your form, build your plan, and keep you accountable every week.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🔥</div>
+          <h3 class="feature-title">Results Culture</h3>
+          <p class="feature-text">
+            No judgement zone, no show-offs — just people who want to train hard, stay consistent, and grow.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS PREVIEW -->
+  <section class="py-20 bg-slate-900/70 border-y border-slate-800" id="programs">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
+        <div>
+          <p class="eyebrow">Programs</p>
+          <h2 class="section-title">Training for Every Level</h2>
+        </div>
+        <a href="services.html" class="inline-flex items-center gap-2 text-xs font-semibold text-lime-300 hover:text-lime-200">
+          View all services
+          <span>➜</span>
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 reveal delay-100">
+        <!-- Card 1 -->
+        <article class="program-card group">
+          <div class="program-img-wrap">
+            <img src="assets/alpha-strength-zone.jpg" alt="Strength training zone" class="program-img group-hover:scale-105" />
+            <div class="program-tag">Strength & Conditioning</div>
+          </div>
+          <div class="p-4 space-y-3">
+            <h3 class="heading-font text-lg">Strength & Conditioning</h3>
+            <p class="program-text">
+              Build strength, power, and athleticism with structured compound lifting and conditioning blocks.
+            </p>
+            <button class="link-ghost">Join strength program</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="program-card group">
+          <div class="program-img-wrap">
+            <img src="assets/alpha-group-class.jpg" alt="Group fitness class" class="program-img group-hover:scale-105" />
+            <div class="program-tag">Fat Loss Training</div>
+          </div>
+          <div class="p-4 space-y-3">
+            <h3 class="heading-font text-lg">Fat Loss Training</h3>
+            <p class="program-text">
+              Science-based training & coaching that helps you drop fat, keep strength, and boost daily energy.
+            </p>
+            <button class="link-ghost">Start fat loss journey</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="program-card group">
+          <div class="program-img-wrap">
+            <img src="assets/alpha-deadlift.jpg" alt="Man deadlifting" class="program-img group-hover:scale-105" />
+            <div class="program-tag">Personal Coaching</div>
+          </div>
+          <div class="p-4 space-y-3">
+            <h3 class="heading-font text-lg">1:1 Personal Training</h3>
+            <p class="program-text">
+              Work directly with a coach who builds your plan, tracks your progress, and pushes you safely.
+            </p>
+            <button class="link-ghost">Book a free consult</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATIONS -->
+  <section class="py-20 bg-slate-950" id="transformations">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6 reveal">
+        <p class="eyebrow">Member Results</p>
+        <h2 class="section-title">Real People. Real Transformations.</h2>
+        <p class="text-sm text-slate-300">
+          Our transformations aren’t filter tricks — they’re the result of months of consistent training,
+          honest coaching, and realistic planning.
+        </p>
+
+        <div class="space-y-4 text-xs text-slate-300">
+          <div class="border-l-2 border-red-500 pl-3">
+            “I stopped guessing my workouts. In 6 months, I’m stronger, leaner, and more confident than ever.”
+          </div>
+          <div class="border-l-2 border-lime-300 pl-3">
+            “The coaches actually watch your form and adjust things. It feels personal, even in group sessions.”
+          </div>
+        </div>
+
+        <a href="gallery.html" class="primary-link">
+          View transformation gallery
+        </a>
+      </div>
+
+      <div class="reveal delay-100">
+        <div class="relative">
+          <img src="assets/alpha-transformation.jpg" alt="Before and after fitness transformation" class="w-full max-w-xl mx-auto rounded-2xl shadow-[0_0_80px_rgba(248,113,113,0.25)]" />
+          <div class="absolute -bottom-5 -right-4 glass-tag">
+            <p class="heading-font text-lg leading-none">+12 kg</p>
+            <p class="text-[10px] text-slate-300">Strength gains</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section id="cta-main" class="py-16 bg-gradient-to-r from-red-600 via-red-500 to-orange-400 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-15 bg-[radial-gradient(circle_at_top,_#ffffff,_transparent_60%)]"></div>
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative flex flex-col lg:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="eyebrow text-slate-100/80">Ready to start?</p>
+        <h2 class="heading-font text-3xl sm:text-4xl text-white">You’re one decision away from a stronger body.</h2>
+        <p class="text-slate-100/80 text-sm max-w-md mt-3">
+          Lock in a free trial session. Come in, feel the space, meet the coaches — decide with your own eyes.
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-3 items-center">
+        <a href="contact.html" class="px-7 py-3 rounded-full bg-slate-950 text-white text-xs font-semibold shadow-lg shadow-slate-900/60 hover:bg-slate-900">
+          Start Your Free Trial
+        </a>
+        <a href="services.html" class="text-xs font-semibold text-slate-100/90 hover:text-white">
+          Explore programs
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 bg-slate-950 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
+      <p>© 2025 Alpha Fitness. All rights reserved.</p>
+      <p>Train hard • Stay consistent • Become Alpha.</p>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="main.js"></script>
+</body>
+</html>
